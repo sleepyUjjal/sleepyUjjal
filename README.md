@@ -5,7 +5,6 @@
 
 I write code 🙂.
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/might.be.ujjal)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ujjaldeep)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ujjaldeep.work@gmail.com)
 [![](https://komarev.com/ghpvc/?username=sleepyUjjal&style=for-the-badge&color=0e75b6)](https://github.com/sleepyUjjal)
